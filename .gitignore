@@ -1,0 +1,12 @@
+# never commit keys or user accounts
+.env
+*.local.*
+data/users.txt
+data/users.txt.tmp
+
+# build output and editor files
+out/
+target/
+.idea/
+*.iml
+.vscode/
