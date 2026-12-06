@@ -52,8 +52,8 @@ TECHNOLOGIES USED:
 
 TEAM MEMBERS
 
-- *Marc Justin E. Gonzales* – Frontend, Backend
-- *Kathleen P. Lontok* – Frontend, Project Proposal
+- *Marc Justin E. Gonzales* – Lead Programmer, Frontend, Backend
+- *Kathleen P. Lontok* – Frontend, Project Proposal, Backend
 - *Althea Jayne I. Jayawon* – Documentation, Frontend, Backend
 
 OOP CONCEPTS DEMONSTRATED
