@@ -99,12 +99,10 @@ SAMPLE SCREENSHOTS
 ![Screenshot 6](Screenshot%202026-12-06%20192847.png)
 
 KNOWN LIMITATIONS:
-Waste identification depends on the availability of the Gemini API and a valid API key.
-AI identification may not always classify an item correctly.
-Estimated material prices may vary depending on location, condition, and buyer.
-Recycling and disposal recommendations depend on the information available in the system and should be checked against local guidelines.
-Recommendations are currently text-based and do not include actual product images.
-The system does not guarantee actual selling prices or profits.
+- Required Description: Users must provide a description of the waste item before proceeding with the analysis.
+- No Forgot Password Feature: The system currently does not have a password recovery or reset option. Users cannot recover their accounts through an automated forgot-password feature.
+- Accurate Weight Input: Users must enter the correct weight of the waste material to receive a more reliable price estimate and calculation. Incorrect weight may affect the results.
+- Gemini API Dependency: Waste identification depends on the availability of the Gemini API and a valid API key.
 
 FUTURE IMPROVEMENTS:
 Add more waste material categories for better identification.
