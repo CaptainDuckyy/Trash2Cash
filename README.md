@@ -40,47 +40,63 @@ MAIN FEATURES:
   - Recommends proper recycling methods and safe disposal practices for materials that cannot be reused or uncycled.
 
 TECHNOLOGIES USED:
-Java – Backend development and system logic.
-HTML – Webpage structure.
-CSS – Website design and layout.
-JavaScript – Frontend interactions and communication with the backend.
-Gemini API – Image-based waste material identification.
-Visual Studio Code – Development environment.
-Web Browser – Used to access and test the application.
 
-TEAM MEMBERS:
-Marc Justin E. Gonzales- Design, Lead Programmer
-Kathleen P. Lontok - Design, Documentation
-Althea Jayne I. Jayawon- Design, Documentation
+- Java – Backend development and system logic.
+- HTML – Webpage structure.
+- CSS – Website design and layout.
+- JavaScript – Frontend interactions and communication with the backend.
+- Gemini API – Image-based waste material identification.
+- Visual Studio Code – Development environment.
+- Web Browser – Used to access and test the application.
 
-OOP CONCEPTS DEMONSTRATED:
-Classes and Objects – Used to organize system components such as WasteMaterial, WasteItem, PlasticMaterial, and MaterialFactory.
-Methods – Perform specific tasks such as creating material objects and providing recycling or disposal instructions.
-Encapsulation – Protects data through private fields, getters, setters, and input validation.
-Inheritance – Allows specific material classes to inherit common properties and methods from WasteMaterial.
-Polymorphism – Allows different waste material objects to provide their own implementations of overridden methods.
-Abstraction – Uses the abstract WasteMaterial class to define common behavior for different waste materials.
-Exception Handling – Handles invalid inputs, such as negative weight or quantity below one, through IllegalArgumentException.
-Arrays/Data Handling – Handles submitted waste item information. The exact array or collection implementation should be identified from the source code.
+
+TEAM MEMBERS
+
+- *Marc Justin E. Gonzales* – Design, Lead Programmer
+- *Kathleen P. Lontok* – Design, Documentation
+- *Althea Jayne I. Jayawon* – Design, Documentation
+
+OOP CONCEPTS DEMONSTRATED
+- *Classes and Objects* – Used to organize system components such as WasteMaterial, WasteItem, PlasticMaterial, and MaterialFactory.
+- *Methods* – Perform specific tasks such as creating material objects and providing recycling or disposal instructions.
+- *Encapsulation* – Protects data through private fields, getters, setters, and input validation.
+- *Inheritance* – Allows specific material classes to inherit common properties and methods from WasteMaterial.
+- *Polymorphism* – Allows different waste material objects to provide their own implementations of overridden methods.
+- *Abstraction* – Uses the abstract WasteMaterial class to define common behavior for different waste materials.
+- *Exception Handling* – Handles invalid inputs, such as negative weight or quantity below one.
 
 INSTRUCTIONS FOR RUNNING THE PROGRAM:
--Prerequisites
-Java Development Kit (JDK)
-Visual Studio Code or another Java-compatible development environment
-Google Gemini API key
-A web browser
+Prerequisites
+- Java Development Kit (JDK)
+- Visual Studio Code or another Java-compatible development environment
+- Google Gemini API key
+- Web browser
 
-Steps
+STEPS:
+1. Open the Trash2Cash project folder in Visual Studio Code.
+2. Make sure the required Java files and project resources are present.
+3. Configure the Gemini API key according to the project's configuration.
+4. Compile the Java source files using the project's configured build process.
+5. Open the terminal in the project directory.
+6. Run the application.
+7. Wait until the terminal displays that Trash2Cash is running.
+8. Open your web browser and visit http://localhost:8080.
+9. Log in or create an account.
+10. Upload a waste item, enter its details, and click *Analyze My Items* to view the recommendations.
+    
+SAMPLE SCREENSHOTS
 
-Open the Trash2Cash project folder in Visual Studio Code.
-Make sure the required Java files and project resources are present.
-Configure the Gemini API key according to the project's configuration.
-Compile the Java source files into the out folder using the project's configured build process.
-Open the terminal in the project directory.
-Run the application 
-Wait until the terminal displays that Trash2Cash is running.
-Open your browser and visit
-Log in or create an account, upload a waste item, enter its details, and click Analyze My Items to view the results.
+### Landing Page
+![Screenshot 1](Screenshot%202026-12-06%20192353.png)
+### Log in Page
+![Screenshot 2](Screenshot%202026-12-06%20192448.png)
+### Upload Page
+![Screenshot 3](Screenshot%202026-12-06%20192552.png)
+![Screenshot 4](Screenshot%202026-12-06%20192640.png)
+### Analysis Result
+![Screenshot 5](Screenshot%202026-12-06%20192753.png)
+### Recommendations
+![Screenshot 6](Screenshot%202026-12-06%20192847.png)
 
 KNOWN LIMITATIONS:
 Waste identification depends on the availability of the Gemini API and a valid API key.
@@ -99,11 +115,12 @@ Provide visual examples of upcycling projects.
 Improve the user interface and overall user experience.
 Add user history to track previously analyzed waste items.
 
-PROJECT CONTRIBUTORS:
-Developed by:
-Marc Justin E. Gonzales
-Kathleen P. Lontok
-Althea Jayne I. Jayawon
+PROJECT CONTRIBUTORS
+
+*Developed by:*
+- Marc Justin E. Gonzales
+- Kathleen P. Lontok
+- Althea Jayne I. Jayawon
 
 Project: Trash2Cash – A Smart Waste Management System
 Purpose: To promote responsible waste management by helping people identify, reuse, recycle, and discover the potential value of unwanted materials.
