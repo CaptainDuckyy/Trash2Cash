@@ -39,4 +39,78 @@ MAIN FEATURES:
   - Calculates production costs, suggest selling prices, and potential earnings from uncycled products.
   - Recommends proper recycling methods and safe disposal practices for materials that cannot be reused or uncycled.
 
+TECHNOLOGIES USED:
+Java – Backend development and system logic.
+HTML – Webpage structure.
+CSS – Website design and layout.
+JavaScript – Frontend interactions and communication with the backend.
+Gemini API – Image-based waste material identification.
+Visual Studio Code – Development environment.
+Web Browser – Used to access and test the application.
+
+TEAM MEMBERS:
+Marc Justin E. Gonzales- Design, Lead Programmer
+Kathleen P. Lontok - Design, Documentation
+Althea Jayne I. Jayawon- Design, Documentation
+
+OOP CONCEPTS DEMONSTRATED:
+Classes and Objects – Used to organize system components such as WasteMaterial, WasteItem, PlasticMaterial, and MaterialFactory.
+Methods – Perform specific tasks such as creating material objects and providing recycling or disposal instructions.
+Encapsulation – Protects data through private fields, getters, setters, and input validation.
+Inheritance – Allows specific material classes to inherit common properties and methods from WasteMaterial.
+Polymorphism – Allows different waste material objects to provide their own implementations of overridden methods.
+Abstraction – Uses the abstract WasteMaterial class to define common behavior for different waste materials.
+Exception Handling – Handles invalid inputs, such as negative weight or quantity below one, through IllegalArgumentException.
+Arrays/Data Handling – Handles submitted waste item information. The exact array or collection implementation should be identified from the source code.
+
+INSTRUCTIONS FOR RUNNING THE PROGRAM:
+-Prerequisites
+Java Development Kit (JDK)
+Visual Studio Code or another Java-compatible development environment
+Google Gemini API key
+A web browser
+
+Steps
+
+Open the Trash2Cash project folder in Visual Studio Code.
+Make sure the required Java files and project resources are present.
+Configure the Gemini API key according to the project's configuration.
+Compile the Java source files into the out folder using the project's configured build process.
+Open the terminal in the project directory.
+Run the application 
+Wait until the terminal displays that Trash2Cash is running.
+Open your browser and visit
+Log in or create an account, upload a waste item, enter its details, and click Analyze My Items to view the results.
+
+KNOWN LIMITATIONS:
+Waste identification depends on the availability of the Gemini API and a valid API key.
+AI identification may not always classify an item correctly.
+Estimated material prices may vary depending on location, condition, and buyer.
+Recycling and disposal recommendations depend on the information available in the system and should be checked against local guidelines.
+Recommendations are currently text-based and do not include actual product images.
+The system does not guarantee actual selling prices or profits.
+
+FUTURE IMPROVEMENTS:
+Add more waste material categories for better identification.
+Improve image recognition accuracy.
+Include actual recycling centers and nearby waste collection facilities.
+Add updated local recycling prices.
+Provide visual examples of upcycling projects.
+Improve the user interface and overall user experience.
+Add user history to track previously analyzed waste items.
+
+PROJECT CONTRIBUTORS:
+Developed by:
+Marc Justin E. Gonzales
+Kathleen P. Lontok
+Althea Jayne I. Jayawon
+
+Project: Trash2Cash – A Smart Waste Management System
+Purpose: To promote responsible waste management by helping people identify, reuse, recycle, and discover the potential value of unwanted materials.
+
+
+
+
+
+
 
