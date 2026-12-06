@@ -52,9 +52,9 @@ TECHNOLOGIES USED:
 
 TEAM MEMBERS
 
-- *Marc Justin E. Gonzales* – Design, Lead Programmer
-- *Kathleen P. Lontok* – Design, Documentation
-- *Althea Jayne I. Jayawon* – Design, Documentation
+- *Marc Justin E. Gonzales* – Frontend, Backend
+- *Kathleen P. Lontok* – Frontend, Project Proposal
+- *Althea Jayne I. Jayawon* – Documentation, Frontend, Backend
 
 OOP CONCEPTS DEMONSTRATED
 - *Classes and Objects* – Used to organize system components such as WasteMaterial, WasteItem, PlasticMaterial, and MaterialFactory.
